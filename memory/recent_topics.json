@@ -1,5 +1,4 @@
 [
-  "The Simple Vehicle Family: Car, Bus, Train, Boat",
   "The Simple Household Object: Table",
   "The Simple Household Object: Blanket",
   "The Simple Food Family: Apple, Banana, Grape, Orange, Peach",
@@ -18,5 +17,6 @@
   "The Color Red",
   "The Shape Square",
   "The Color Pink",
-  "The Shape Rectangle"
+  "The Shape Rectangle",
+  "The Shape Star"
 ]
