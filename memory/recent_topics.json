@@ -1,5 +1,4 @@
 [
-  "The Simple Household Object: Table",
   "The Simple Household Object: Blanket",
   "The Simple Food Family: Apple, Banana, Grape, Orange, Peach",
   "The Simple Household Object: Pillow",
@@ -18,5 +17,6 @@
   "The Shape Square",
   "The Color Pink",
   "The Shape Rectangle",
-  "The Shape Star"
+  "The Shape Star",
+  "The Simple Household Object: Crayon"
 ]
